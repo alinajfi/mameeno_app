@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1055168537213",
+    "project_id": "motherly-1a8ce",
+    "storage_bucket": "motherly-1a8ce.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1055168537213:android:96e48e4996a8b591188714",
+        "android_client_info": {
+          "package_name": "com.motherly.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdOzTFB-vzQlSt6L6JoC66mmCGRocCwqI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1055168537213:android:48df0b0d22a9cef0188714",
+        "android_client_info": {
+          "package_name": "com.motherly.track.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdOzTFB-vzQlSt6L6JoC66mmCGRocCwqI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,63 @@
+class Assets {
+  static const logo = 'assets/images/logo.png';
+  static const shapesBg = 'assets/images/shapes_bg.png';
+  static const walkthrough1 = 'assets/images/walkthrough_1.svg';
+  static const walkthrough2 = 'assets/images/walkthrough_2.svg';
+  static const walkthrough3 = 'assets/images/walkthrough_3.svg';
+  static const overview2 = 'assets/images/overview_2.svg';
+  static const overview3 = 'assets/images/overview_3.svg';
+  static const overview4 = 'assets/images/overview_4.svg';
+  static const overview5 = 'assets/images/overview_5.png';
+  static const bgShape1 = 'assets/images/bg_shape1.svg';
+  static const bgShape2 = 'assets/images/bg_shape2.svg';
+  static const bgShape3 = 'assets/images/bg_shape3.svg';
+  static const bgShape4 = 'assets/images/bg_shape4.svg';
+  static const signupSuccess = 'assets/images/signup_success.svg';
+  static const homeWelcomeImage = 'assets/images/home_welcome_image.svg';
+
+  // Icons -----------
+
+  static const chevronLeft = 'assets/icons/chevron_left.svg';
+  static const chevronRight = 'assets/icons/chevron_right.svg';
+  static const chevronDown = 'assets/icons/chevron_down.svg';
+  static const emailIcon = 'assets/icons/email_icon.svg';
+  static const lockIcon = 'assets/icons/lock_icon.svg';
+  static const facebookIcon = 'assets/icons/facebook_icon.svg';
+  static const googleIcon = 'assets/icons/google_icon.svg';
+  static const appleIcon = 'assets/icons/apple_icon.svg';
+  static const addIcon = 'assets/icons/add_icon.svg';
+  static const userIcon = 'assets/icons/user_icon.svg';
+  static const calendarIcon = 'assets/icons/calendar_icon.svg';
+  static const homeInactive = 'assets/icons/home_inactive.svg';
+  static const heartInactive = 'assets/icons/heart_inactive.svg';
+  static const messageInactive = 'assets/icons/message_inactive.svg';
+  static const peopleInactive = 'assets/icons/people_inactive.svg';
+  static const homeActive = 'assets/icons/home_active.svg';
+  static const heartActive = 'assets/icons/heart_active.svg';
+  static const bellIcon = 'assets/icons/bell_icon.svg';
+  static const settingIcon = 'assets/icons/setting_icon.svg';
+  static const clockIcon = 'assets/icons/clock_icon.svg';
+  static const deleteIcon = 'assets/icons/delete_icon.svg';
+  static const searchIcon = 'assets/icons/search_icon.svg';
+  static const createChatIcon = 'assets/icons/create_chat_icon.svg';
+  static const galleryIcon = 'assets/icons/gallery_icon.svg';
+  static const chatNotificationIcon = 'assets/icons/chat_notification_icon.svg';
+  static const pinChatIcon = 'assets/icons/pin_chat_icon.svg';
+  static const filterIcon = 'assets/icons/filter_icon.svg';
+  static const phoneIcon = 'assets/icons/phone_icon.svg';
+  static const videoCameraIcon = 'assets/icons/video_camera_icon.svg';
+  static const addCircledIcon = 'assets/icons/add_circled_icon.svg';
+  static const cameraIcon = 'assets/icons/camera_icon.svg';
+  static const micIcon = 'assets/icons/mic_icon.svg';
+  static const sendIcon = 'assets/icons/send_icon.png';
+  static const babySexIcon = 'assets/icons/baby_sex_icon.svg';
+  static const dueDateIcon = 'assets/icons/due_date_icon.svg';
+  static const editIcon = 'assets/icons/edit_icon.svg';
+  static const helpAndFeedback = 'assets/icons/help_and_feedback.svg';
+  static const logoutIcon = 'assets/icons/logout_icon.svg';
+  static const notificationSettings = 'assets/icons/notification_settings.svg';
+  static const personalDetails = 'assets/icons/personal_details.svg';
+  static const commentIcon = 'assets/icons/comment_icon.svg';
+  static const subscriptionIcon = 'assets/icons/subscription_icon.svg';
+  static const dollarIcon = 'assets/icons/dollar_icon.svg';
+}
